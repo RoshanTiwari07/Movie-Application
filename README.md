@@ -1,50 +1,93 @@
-# Welcome to your Expo app 👋
+# Movie Application
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern, responsive movie discovery application built with React Native and Expo. This application allows users to browse popular movies, search for specific titles, save favorites, and view detailed information about each movie.
 
-## Get started
+## Features
 
-1. Install dependencies
+- **Home Screen**: Browse the latest and most popular movies
+- **Search Functionality**: Find movies by title, genre, or keywords
+- **Movie Details**: View comprehensive information about selected movies
+- **User Profiles**: Personalized experience with user accounts
+- **Saved Movies**: Bookmark your favorite movies for later
+- **Modern UI**: Sleek, intuitive interface with smooth animations
 
+## Tech Stack
+
+- React Native
+- Expo Router for navigation
+- TypeScript for type safety
+- TMDB API for movie data
+- Tailwind CSS (via NativeWind) for styling
+
+## Installation
+
+### Prerequisites
+
+- Node.js (v14 or later)
+- npm or yarn
+- Expo CLI
+- iOS Simulator or Android Emulator (optional for mobile testing)
+
+### Setup Instructions
+
+1. Clone the repository:
    ```bash
+   git clone https://github.com/RoshanTiwari07/Movie-Application.git
+   cd Movie-Application
+
+2. Install dependencies:
    npm install
-   ```
+   # or
+   yarn install   
 
-2. Start the app
+3. Create a .env file in the root directory with your TMDB API key:
+   EXPO_PUBLIC_MOVIE_DB_API_KEY=your_tmdb_api_key_here
+     To get an API key, register at https://www.themoviedb.org/settings/api
 
-   ```bash
+4. Start the development server:
    npx expo start
-   ```
 
-In the output, you'll find options to open the app in a
+5. Run on your preferred platform:
+   Press i for iOS simulator
+   Press a for Android emulator
+   Scan the QR code with Expo Go app on your physical device
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Project Structure:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Movie_app/
+├── app/                   # Main application screens
+│   ├── (tabs)/           # Tab-based navigation screens
+│   │   ├── index.tsx     # Home screen
+│   │   ├── search.tsx    # Search screen
+│   │   ├── saved.tsx     # Saved movies screen
+│   │   ├── profile.tsx   # User profile screen
+│   │   └── _layout.tsx   # Tab navigation layout
+│   └── movies/           # Movie detail screens
+│       └── [id].tsx      # Dynamic route for movie details
+├── assets/               # Images, fonts, and static resources
+├── components/           # Reusable UI components
+├── constants/            # App constants and theme settings
+├── services/             # API services and data fetching logic
+└── types/                # TypeScript type definitions
 
-## Get a fresh project
 
-When you're ready, run:
+API Integration
+This application uses The Movie Database (TMDB) API to fetch movie data. Key endpoints used:
 
-```bash
-npm run reset-project
-```
+/discover/movie - Browse popular movies
+/search/movie - Search for specific movies
+/movie/{id} - Get detailed information about a specific movie
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Contributing
+Fork the repository
+Create your feature branch: git checkout -b feature/amazing-feature
+Commit your changes: git commit -m 'Add some amazing feature'
+Push to the branch: git push origin feature/amazing-feature
+Open a Pull Request
+License
+This project is licensed under the MIT License - see the LICENSE file for details.
 
-## Learn more
+Contact
+Roshan Tiwari - roshan9tiwari@gmail.com
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Project Link: https://github.com/RoshanTiwari07/Movie-Application ``````
